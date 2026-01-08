@@ -1,0 +1,177 @@
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Georgia', 'Times New Roman', serif;
+    margin-left: 20%;
+    margin-right: 20%;
+    background-color: #efebe9; 
+    background-image: url('3431856.jpg');
+    color: #1a1a1a;
+    line-height: 2;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto 1fr auto; 
+    grid-template-areas: 
+    "fejlec"
+    "menu"
+    "tartalom"
+    "lablec";
+}
+
+header {
+    grid-area: fejlec;
+    background-color: #3e2723;
+    color: #ffffff;
+    padding: 40px 20px;
+    text-align: center;
+    border-bottom: 5px solid #8d6e63;
+}
+
+nav {
+    grid-area: menu;
+    background-color: #5d4037;
+    padding: 15px;
+}
+
+main {
+    grid-area: tartalom;
+    padding: 50px 20px;
+    background-color: #5d4037;
+}
+
+footer {
+    grid-area: lablec;
+    background-color: #1a1a1a;
+    color: #efebe9;
+    text-align: center;
+    padding: 20px;
+    border-top: 5px solid #8d6e63;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+nav a {
+    color: #efebe9;
+    text-decoration: none;
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+    padding: 12px 25px;
+    border: 1px solid #8d6e63;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    font-size: 0.9em;
+}
+
+nav a:hover, nav a.aktiv {
+    background-color: #efebe9;
+    color: #3e2723;
+    border-color: #fff;
+}
+
+.belso-kartya-racs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    max-width: 1000px;
+    margin: 0 auto;
+    align-items: center; 
+}
+
+.egy-oszlop {
+    grid-template-columns: 1fr; 
+}
+
+.kartya {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 8px;
+    border-left: 5px solid #3e2723;
+    box-shadow: 5px 5px 15px rgba(62, 39, 35, 0.15);
+}
+
+.kartya h2 {
+    color: #3e2723;
+    border-bottom: 2px solid #d7ccc8;
+    padding-bottom: 10px;
+    margin-top: 0;
+}
+
+.kep-kartya {
+    text-align: center;
+    padding: 20px;
+    margin: 0; 
+}
+
+.kep-kartya img {
+    width: 100%;
+    max-width: 350px;    
+    height: auto;        
+    border-radius: 4px;
+    border: 1px solid #d7ccc8;
+    padding: 5px;
+    background-color: #fff;
+    display: block;
+    margin: 0 auto;
+}
+
+
+figcaption {
+    margin-top: 10px;
+    font-style: italic;
+    color: #5d4037;
+}
+
+.fejlec-barna {
+    background-color: #3e2723;
+    color: white;
+}
+
+@media screen and (max-width: 600px) {
+    
+    .belso-kartya-racs {
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav a {
+        display: block;
+        text-align: center;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    header {
+        padding: 20px;
+    }
+    
+    header h1 {
+        font-size: 1.5em;
+    }
+
+    main {
+        padding: 20px 10px;
+    }
+
+    .kartya {
+        width: 100%;
+        box-sizing: border-box;
+    }
+}
